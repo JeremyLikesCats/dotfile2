@@ -1,0 +1,56 @@
+*{
+  font-family: Iosevka Nerd Font;
+  padding: 1px 2px;
+  color: #D8ABB7;
+}
+
+window#waybar {
+  font-size: 13px;
+  color: white;
+  background: #211c3b;
+  opacity: 0.95;
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+#network,
+#battery,
+#pulseaudio,
+#clock{
+  margin: 0px;
+  font-size: 13px;
+}
+
+
+#battery.warning.charging *{
+  color: white;
+}
+
+#battery.critical *{
+  color: #e06c75;
+}
+
+#workspaces {
+  font-size: 13px;
+  margin: 2px 0px;
+  color: black;
+}
+
+#workspaces button.focused * {
+}
+
+#workspaces button.urgent * {
+  color: #630330;
+}
+
+#workspaces button:hover {
+  background: transparent;
+}
+#custom-separator{
+color: #414a4c; 
+}
+#custom-power{
+  margin-right: 2px;
+}
